@@ -1,0 +1,102 @@
+# ==========================================
+# Cross-Platform Go Binaries & Build Outputs
+# ==========================================
+# Linux / macOS Executables (frequently compiled without extensions)
+/bin/
+/dist/
+/out/
+*.out
+*.exe
+*.exe~
+*.dll
+*.so
+*.dylib
+
+# Specific target release binaries (common cross-compilation outputs)
+*_linux_amd64
+*_linux_arm64
+*_windows_amd64.exe
+*_windows_arm64.exe
+*_darwin_amd64
+*_darwin_arm64
+
+# ==========================================
+# Go Tooling & Test Artifacts
+# ==========================================
+# Test binaries and coverage reports
+*.test
+*.prof
+*.out
+coverage.html
+profile.cov
+
+# Go workspace file (if using local multi-module development)
+go.work
+go.work.sum
+
+# Go vendor directory
+# (Uncomment if you do NOT want to check in vendored dependencies)
+# /vendor/
+
+# ==========================================
+# Environment & Secret Files
+# ==========================================
+.env
+.env.local
+.env.*.local
+*.pem
+*.key
+
+# ==========================================
+# Operating System Files
+# ==========================================
+# macOS
+.DS_Store
+.AppleDouble
+.LSOverride
+._*
+
+# Windows
+Thumbs.db
+Thumbs.db:encryptable
+ehthumbs.db
+ehthumbs_vista.db
+[Dd]esktop.ini
+$RECYCLE.BIN/
+
+# Linux
+*~
+.fuse_hidden*
+.directory
+
+# ==========================================
+# IDEs & Code Editors
+# ==========================================
+# VS Code
+.vscode/*
+!.vscode/settings.json
+!.vscode/tasks.json
+!.vscode/launch.json
+!.vscode/extensions.json
+*.code-workspace
+
+# JetBrains / GoLand
+.idea/
+*.iml
+
+# Neovim / Vim / Emacs
+[._]*.s[a-v][a-z]
+[._]*.sw[a-p]
+[._]s[a-rt-v][a-z]
+[._]ss[a-gi-z]
+.*.swp
+.netrwhist
+*~
+\#*\#
+.\#*
+
+# ==========================================
+# Cross-Platform Build Tools (Goreleaser, Packr, etc.)
+# ==========================================
+.goreleaser.yaml.old
+*-packr.go
