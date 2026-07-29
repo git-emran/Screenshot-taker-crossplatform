@@ -44,4 +44,16 @@ func isBlank(img image.Image) bool {
 	b := img.Bounds()
 	samples := 0
 	blackCount := 0
+
+	for x := b.Min.X; x < b.Max.X; x += b.Dx() / 10 {
+		for y := b.Min.Y; y < b.Max.Y; y += b.Dx() / 10 {
+			r, g, bl, _ := img.At(x, y).RGBA()
+			samples++
+			if r == 0 && g == 0 && bl == 0 {
+				blackCount++
+			}
+		}
+	}
+
+	return samples > 0 && blackCount == samples
 }
