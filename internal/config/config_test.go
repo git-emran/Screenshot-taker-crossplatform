@@ -16,7 +16,7 @@ func TestLoad_DefaultsWhenNoFile(t *testing.T) {
 	}
 }
 
-func TestSaveThenLoad_RoundTrips(t testing.T) {
+func TestSaveThenLoad_RoundTrips(t *testing.T) {
 	t.Setenv("XDG_CONFIG_HOME", t.TempDir())
 
 	want := Settings{DefaultSaveDir: "/tmp/whatever", LastColor: "#00ff00", LastStrokeWidth: 9}
